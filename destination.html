@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Destinations - Travel Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .page-content {
+      padding: 100px 50px;
+      color: #333;
+      background: #fff;
+      min-height: 100vh;
+    }
+    .page-title {
+      font-size: 3em;
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .page-subtitle {
+      text-align: center;
+      font-size: 1.2em;
+      color: #666;
+      margin-bottom: 60px;
+    }
+    .destinations-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .destination-card {
+      position: relative;
+      height: 300px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    .destination-card:hover {
+      transform: scale(1.05);
+    }
+    .destination-content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+      padding: 30px;
+      color: #fff;
+    }
+    .destination-title {
+      font-size: 2em;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .destination-desc {
+      font-size: 1em;
+      opacity: 0.9;
+    }
+    .dest-1 { background: linear-gradient(45deg, #ff6b6b, #ee5a24); }
+    .dest-2 { background: linear-gradient(45deg, #4ecdc4, #44a08d); }
+    .dest-3 { background: linear-gradient(45deg, #a8edea, #fed6e3); color: #333; }
+    .dest-4 { background: linear-gradient(45deg, #667eea, #764ba2); }
+    .dest-5 { background: linear-gradient(45deg, #f093fb, #f5576c); }
+    .dest-6 { background: linear-gradient(45deg, #4facfe, #00f2fe); }
+    
+    .back-btn {
+      display: inline-block;
+      padding: 15px 40px;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-top: 40px;
+      display: block;
+      width: 200px;
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .back-btn:hover {
+      background: #555;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div class="page-content">
+    <h1 class="page-title">Explore Destinations</h1>
+    <p class="page-subtitle">Discover the world's most beautiful places</p>
+    
+    <div class="destinations-grid">
+      <div class="destination-card dest-1">
+        <div class="destination-content">
+          <h3 class="destination-title">Bali, Indonesia</h3>
+          <p class="destination-desc">Tropical paradise with stunning beaches and vibrant culture</p>
+        </div>
+      </div>
+      
+      <div class="destination-card dest-2">
+        <div class="destination-content">
+          <h3 class="destination-title">Santorini, Greece</h3>
+          <p class="destination-desc">Iconic white buildings with breathtaking ocean views</p>
+        </div>
+      </div>
+      
+      <div class="destination-card dest-3">
+        <div class="destination-content">
+          <h3 class="destination-title">Paris, France</h3>
+          <p class="destination-desc">City of love and art, rich in history and culture</p>
+        </div>
+      </div>
+      
+      <div class="destination-card dest-4">
+        <div class="destination-content">
+          <h3 class="destination-title">Tokyo, Japan</h3>
+          <p class="destination-desc">Futuristic metropolis blending tradition and innovation</p>
+        </div>
+      </div>
+      
+      <div class="destination-card dest-5">
+        <div class="destination-content">
+          <h3 class="destination-title">New York, USA</h3>
+          <p class="destination-desc">The city that never sleeps, full of energy and opportunities</p>
+        </div>
+      </div>
+      
+      <div class="destination-card dest-6">
+        <div class="destination-content">
+          <h3 class="destination-title">Sydney, Australia</h3>
+          <p class="destination-desc">Harbor city with stunning beaches and iconic landmarks</p>
+        </div>
+      </div>
+    </div>
+    
+    <a href="index.html" class="back-btn">Back to Main Page</a>
+  </div>
+</body>
+</html>

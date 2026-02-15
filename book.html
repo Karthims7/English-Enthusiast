@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Session - English Enthusiast</title>
+  <meta name="description" content="Book your free 15-minute trial session. Assess your level and experience our teaching style. Start your English journey today!">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✨</span>
+        English Enthusiast
+      </a>
+      
+      <nav class="nav-desktop">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="book.html" class="btn btn-primary">Book a Session</a></li>
+        </ul>
+      </nav>
+      
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+  
+  <div class="nav-overlay" id="navOverlay"></div>
+  <nav class="nav-mobile" id="navMobile">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="book.html" class="active">Book a Session</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="section" style="padding-top: 8rem; background: var(--off-white);">
+    <div class="container">
+      <div class="section-header">
+        <h1>Book a Session</h1>
+        <p>Ready to start your English journey? Book your free 15-minute trial session today!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section class="section booking-section">
+    <div class="container">
+      <div class="booking-grid">
+        <!-- Booking Info -->
+        <div class="booking-info">
+          <h2>Start Your Journey Today</h2>
+          <p>Book your FREE 15-minute trial session. This is your chance to:</p>
+          
+          <div class="booking-features">
+            <div class="booking-feature">
+              <div class="booking-feature-icon">🎯</div>
+              <div>
+                <h4>Assess Your Level</h4>
+                <p>We'll discuss your current English level and goals</p>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <div class="booking-feature-icon">📋</div>
+              <div>
+                <h4>Get a Learning Plan</h4>
+                <p>Receive a personalized plan based on your needs</p>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <div class="booking-feature-icon">💡</div>
+              <div>
+                <h4>Experience My Teaching</h4>
+                <p>See my interactive teaching style firsthand</p>
+              </div>
+            </div>
+            <div class="booking-feature">
+              <div class="booking-feature-icon">❓</div>
+              <div>
+                <h4>Ask Questions</h4>
+                <p>Get answers about courses, pricing, and schedule</p>
+              </div>
+            </div>
+          </div>
+          
+          <div style="background: var(--primary-light); padding: 1.5rem; border-radius: var(--radius-lg); margin-top: 2rem;">
+            <h4 style="margin-bottom: 0.5rem;">🎉 Special Offer</h4>
+            <p style="margin: 0; font-size: 0.95rem;">Book your trial today and get 20% off your first course enrollment!</p>
+          </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="booking-form-wrapper">
+          <form class="booking-form" id="bookingForm">
+            <h3 style="margin-bottom: 1.5rem; text-align: center;">Book Your Free Trial</h3>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" required placeholder="John">
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required placeholder="Doe">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="john@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="phone">WhatsApp Number *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+1 234 567 8900">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="englishLevel">Current English Level</label>
+                <select id="englishLevel" name="englishLevel">
+                  <option value="">Select level</option>
+                  <option value="beginner">Beginner</option>
+                  <option value="elementary">Elementary</option>
+                  <option value="intermediate">Intermediate</option>
+                  <option value="upper-intermediate">Upper Intermediate</option>
+                  <option value="advanced">Advanced</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="courseInterest">Interested In</label>
+                <select id="courseInterest" name="courseInterest">
+                  <option value="">Select course</option>
+                  <option value="spoken-beginner">Spoken English for Beginners</option>
+                  <option value="fluency">Intermediate Fluency Program</option>
+                  <option value="workplace">Interview & Workplace English</option>
+                  <option value="ielts">IELTS Preparation</option>
+                  <option value="not-sure">Not Sure Yet</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="goals">What are your English goals?</label>
+              <textarea id="goals" name="goals" placeholder="Tell us about your goals - e.g., pass IELTS, improve business communication, prepare for job interview, etc."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>Select Preferred Date</label>
+              <div class="calendar-widget">
+                <div class="calendar-header">
+                  <h4 id="calendarMonth">February 2026</h4>
+                  <div class="calendar-nav">
+                    <button type="button" id="prevMonth">◀</button>
+                    <button type="button" id="nextMonth">▶</button>
+                  </div>
+                </div>
+                <div class="calendar-days" id="calendarDays">
+                </div>
+              </div>
+              <input type="hidden" id="selectedDate" name="selectedDate">
+            </div>
+
+            <div class="form-group">
+              <label for="timeSlot">Preferred Time</label>
+              <select id="timeSlot" name="timeSlot">
+                <option value="">Select a time</option>
+                <option value="morning-1">Morning: 8:00 AM - 9:00 AM</option>
+                <option value="morning-2">Morning: 9:00 AM - 10:00 AM</option>
+                <option value="morning-3">Morning: 10:00 AM - 11:00 AM</option>
+                <option value="afternoon-1">Afternoon: 12:00 PM - 1:00 PM</option>
+                <option value="afternoon-2">Afternoon: 2:00 PM - 3:00 PM</option>
+                <option value="afternoon-3">Afternoon: 3:00 PM - 4:00 PM</option>
+                <option value="evening-1">Evening: 5:00 PM - 6:00 PM</option>
+                <option value="evening-2">Evening: 6:00 PM - 7:00 PM</option>
+                <option value="evening-3">Evening: 7:00 PM - 8:00 PM</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg">Book Free Trial Session</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="cards-grid">
+        <div class="course-card">
+          <div class="course-card-content">
+            <h3>How does the free trial work?</h3>
+            <p class="course-card-description">The free 15-minute trial is a chance for us to get to know each other. We'll discuss your goals, assess your level, and you can experience my teaching style firsthand.</p>
+          </div>
+        </div>
+        <div class="course-card">
+          <div class="course-card-content">
+            <h3>What platform do you use for sessions?</h3>
+            <p class="course-card-description">I use Zoom for video calls, which allows screen sharing, recording (with permission), and interactive whiteboards. You'll also have access to WhatsApp for quick questions between sessions.</p>
+          </div>
+        </div>
+        <div class="course-card">
+          <div class="course-card-content">
+            <h3>Can I change my schedule?</h3>
+            <p class="course-card-description">Yes! You can reschedule or cancel sessions up to 24 hours before the scheduled time. Life happens, and I understand that.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">✨</span>
+            English Enthusiast
+          </a>
+          <p>Helping professionals worldwide master English with confidence through personalized online tutoring.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="book.html">Book Session</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="resources.html">Blog</a></li>
+            <li><a href="resources.html">Study Materials</a></li>
+            <li><a href="resources.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="book.html">Book a Session</a></li>
+            <li><a href="#">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="YouTube">📺</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+        <p class="footer-copyright">© 2026 English Enthusiast. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+
+  <script>
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    const menuToggle = document.getElementById('menuToggle');
+    const navMobile = document.getElementById('navMobile');
+    const navOverlay = document.getElementById('navOverlay');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('active');
+      navMobile.classList.toggle('active');
+      navOverlay.classList.toggle('active');
+    });
+
+    navOverlay.addEventListener('click', () => {
+      menuToggle.classList.remove('active');
+      navMobile.classList.remove('active');
+      navOverlay.classList.remove('active');
+    });
+
+    document.querySelectorAll('.nav-mobile a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuToggle.classList.remove('active');
+        navMobile.classList.remove('active');
+        navOverlay.classList.remove('active');
+      });
+    });
+
+    // Calendar functionality
+    const calendarDays = document.getElementById('calendarDays');
+    const calendarMonth = document.getElementById('calendarMonth');
+    const prevMonthBtn = document.getElementById('prevMonth');
+    const nextMonthBtn = document.getElementById('nextMonth');
+    const selectedDateInput = document.getElementById('selectedDate');
+
+    let currentDate = new Date();
+    let selectedDate = null;
+
+    const monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+    function generateCalendar(date) {
+      const year = date.getFullYear();
+      const month = date.getMonth();
+      
+      calendarMonth.textContent = `${monthNames[month]} ${year}`;
+      calendarDays.innerHTML = '';
+      
+      const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+      dayNames.forEach(day => {
+        const dayHeader = document.createElement('div');
+        dayHeader.className = 'calendar-day header';
+        dayHeader.textContent = day;
+        calendarDays.appendChild(dayHeader);
+      });
+      
+      const firstDay = new Date(year, month, 1).getDay();
+      const daysInMonth = new Date(year, month + 1, 0).getDate();
+      const today = new Date();
+      
+      for (let i = 0; i < firstDay; i++) {
+        const emptyDay = document.createElement('div');
+        emptyDay.className = 'calendar-day disabled';
+        calendarDays.appendChild(emptyDay);
+      }
+      
+      for (let day = 1; day <= daysInMonth; day++) {
+        const dayElement = document.createElement('div');
+        dayElement.className = 'calendar-day';
+        dayElement.textContent = day;
+        
+        const currentDay = new Date(year, month, day);
+        
+        if (currentDay < new Date(today.getFullYear(), today.getMonth(), today.getDate())) {
+          dayElement.classList.add('disabled');
+        } else {
+          dayElement.addEventListener('click', () => {
+            document.querySelectorAll('.calendar-day').forEach(d => d.classList.remove('selected'));
+            dayElement.classList.add('selected');
+            selectedDate = currentDay;
+            selectedDateInput.value = currentDay.toISOString().split('T')[0];
+          });
+        }
+        
+        calendarDays.appendChild(dayElement);
+      }
+    }
+
+    prevMonthBtn.addEventListener('click', () => {
+      currentDate.setMonth(currentDate.getMonth() - 1);
+      generateCalendar(currentDate);
+    });
+
+    nextMonthBtn.addEventListener('click', () => {
+      currentDate.setMonth(currentDate.getMonth() + 1);
+      generateCalendar(currentDate);
+    });
+
+    generateCalendar(currentDate);
+
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for booking! We will contact you shortly to confirm your session.');
+    });
+  </script>
+</body>
+</html>

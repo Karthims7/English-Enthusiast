@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>News - Travel Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .page-content {
+      padding: 100px 50px;
+      color: #333;
+      background: #f8f9fa;
+      min-height: 100vh;
+    }
+    .page-title {
+      font-size: 3em;
+      text-align: center;
+      margin-bottom: 40px;
+      color: #333;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .news-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .news-card:hover {
+      transform: translateY(-5px);
+    }
+    .news-date {
+      color: #03a9f4;
+      font-weight: 600;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .news-title {
+      font-size: 1.5em;
+      margin-bottom: 15px;
+      color: #333;
+    }
+    .news-content {
+      line-height: 1.6;
+      color: #666;
+      margin-bottom: 20px;
+    }
+    .back-btn {
+      display: inline-block;
+      padding: 15px 40px;
+      background: #03a9f4;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-top: 40px;
+      display: block;
+      width: 200px;
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .back-btn:hover {
+      background: #0288d1;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div class="page-content">
+    <h1 class="page-title">Latest Travel News</h1>
+    
+    <div class="news-grid">
+      <div class="news-card">
+        <span class="news-date">March 15, 2024</span>
+        <h3 class="news-title">New Visa-Free Destinations</h3>
+        <p class="news-content">
+          Exciting news for travelers! Several countries have announced new visa-free policies 
+          for tourists, making international travel more accessible than ever before.
+        </p>
+      </div>
+      
+      <div class="news-card">
+        <span class="news-date">March 10, 2024</span>
+        <h3 class="news-title">Sustainable Tourism Initiatives</h3>
+        <p class="news-content">
+          Learn about the latest sustainable tourism initiatives around the world and how you 
+          can travel responsibly while minimizing your environmental impact.
+        </p>
+      </div>
+      
+      <div class="news-card">
+        <span class="news-date">March 5, 2024</span>
+        <h3 class="news-title">Hidden Gems of 2024</h3>
+        <p class="news-content">
+          Discover the world's best-kept secrets with our list of hidden gem destinations 
+          that are perfect for your next adventure.
+        </p>
+      </div>
+    </div>
+    
+    <a href="index.html" class="back-btn">Back to Main Page</a>
+  </div>
+</body>
+</html>
